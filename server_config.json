@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"GenomeMCP\":{\"command\":\"uvx\",\"args\":[\"--from\",\"iflow-mcp-eldergenix-genomemcp\",\"python\",\"-c\",\"from src.main import mcp; mcp.run()\"],\"values\":{}}}}"}

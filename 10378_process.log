@@ -1,1 +1,3 @@
 2026-02-26 18:26:23 [SUCCESS] 本地测试: 成功发现10个工具 (search_clinvar, get_variant_report, get_supporting_literature, get_gene_info, get_genomic_context, find_related_genes, get_discovery_evidence, get_population_stats, get_pathway_info, visualize_pathway)
+2026-02-26 18:26:34 [SUCCESS] Git推送: 成功推送iflow分支到远程仓库
+2026-02-26 18:26:47 [SUCCESS] 上传官方仓库: 成功发布到PyPI (iflow-mcp_eldergenix-genomemcp)
